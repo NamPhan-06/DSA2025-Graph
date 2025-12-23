@@ -1,0 +1,14 @@
+C:\Users\DELL\DSA\Graph\bin\Debug\net9.0\Graph.exe
+C:\Users\DELL\DSA\Graph\bin\Debug\net9.0\Graph.deps.json
+C:\Users\DELL\DSA\Graph\bin\Debug\net9.0\Graph.runtimeconfig.json
+C:\Users\DELL\DSA\Graph\bin\Debug\net9.0\Graph.dll
+C:\Users\DELL\DSA\Graph\bin\Debug\net9.0\Graph.pdb
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\Graph.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\Graph.AssemblyInfoInputs.cache
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\Graph.AssemblyInfo.cs
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\Graph.csproj.CoreCompileInputs.cache
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\Graph.dll
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\refint\Graph.dll
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\Graph.pdb
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\Graph.genruntimeconfig.cache
+C:\Users\DELL\DSA\Graph\obj\Debug\net9.0\ref\Graph.dll
